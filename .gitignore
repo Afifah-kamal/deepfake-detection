@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Machine Learning Models
+*.h5
+*.hdf5
+*.pb
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.pt
+saved_model/
+checkpoints/
+models/
+*.safetensors
+
+# Large Data Files
+*.csv
+*.xlsx
+*.json
+*.parquet
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+
+# Training Outputs
+logs/
+tensorboard/
+runs/
+outputs/
+results/
+experiments/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# System Files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+temp/
+tmp/
